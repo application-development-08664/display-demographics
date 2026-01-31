@@ -1,0 +1,32 @@
+using System;
+
+class Program
+{
+    static void Main(string[] args)
+    {
+        // 1. Define variables
+        long studentId = 202400123;
+        string fullName = "Paul Ace Montealto";
+        string nickName = "Ace";
+        string gender = "Male";
+        int yearLevel = 2;
+        string homeLocation = "CEBU, Philippines";
+        string course = "BS Computer Science";
+        long mobileNo = 0982739471;
+        string personalEmail = "CebuMontealtoAce2005@gmail.com";
+
+        // 2. Display values
+        Console.WriteLine("=== Student Demographics ===");
+        Console.WriteLine("Student ID     : " + studentId);
+        Console.WriteLine("Full Name      : " + fullName);
+        Console.WriteLine("Nick Name      : " + nickName);
+        Console.WriteLine("Gender         : " + gender);
+        Console.WriteLine("Year Level     : " + yearLevel);
+        Console.WriteLine("Home Location  : " + homeLocation);
+        Console.WriteLine("Course         : " + course);
+        Console.WriteLine("Mobile No.     : " + mobileNo);
+        Console.WriteLine("Personal Email : " + personalEmail);
+
+        Console.ReadLine();
+    }
+}
