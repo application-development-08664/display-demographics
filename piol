@@ -1,0 +1,20 @@
+using System;
+
+public class HelloWorld
+{
+    public static void Main(string[] args)
+    {
+        Console.WriteLine ("Demographics Program by Rey Angelo R. Piol\n");
+        
+        Console.WriteLine ("Stident ID     : 24884439");
+        Console.WriteLine ("Full Name      : Rey Angelo R. Piol");
+        Console.WriteLine ("Nick Name      : Ray");
+        Console.WriteLine ("Gender         : Male");
+        Console.WriteLine ("Year Level     : 2");
+        Console.WriteLine ("Home Location  : Mactan Street, Mabolo, Cebu City");
+        Console.WriteLine ("Course         : BSCS");
+        Console.WriteLine ("Mobile No.     : 09628742851");
+        Console.WriteLine ("Personal email : reipiol42@gmail.com");
+
+    }
+}
