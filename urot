@@ -1,0 +1,22 @@
+
+
+using System;
+
+public class display-demographics
+{
+    public static void Main(string[] args)
+    {
+        Console.WriteLine ("Demographics program by Gigi Urot");
+        Console.WriteLine (" ");
+        Console.WriteLine ("Student ID     : 20223913");
+        Console.WriteLine ("Full Name      : Gigi Urot");
+        Console.WriteLine ("Nick Name      : Badidi");
+        Console.WriteLine ("Gender         : Female");
+        Console.WriteLine ("Year Level     : 2nd Year");
+        Console.WriteLine ("Home Location  : 466-K Tres de Abril St. Cebu City");
+        Console.WriteLine ("Course         : BSIT");
+        Console.WriteLine ("Mobile No.     : 09086741425");
+        Console.WriteLine ("Personal Email : gurot25@gmail.com");
+    }
+    
+}
