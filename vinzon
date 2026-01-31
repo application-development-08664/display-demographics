@@ -1,0 +1,35 @@
+// Online C# Editor for free
+// Write, Edit and Run your C# code using C# Online Compiler
+
+using System;
+
+ class Program
+{
+    public static void Main(string[] args)
+    {
+        string fullname = "Vincent Ray A. Vinzon";
+        int StdId = 24828980;
+        string nickname = "nikka's dream";
+        string gender = "male";
+        int yearlvl = 2;
+        string homeLoc = "Cebu City";
+        string program = "Computer Science";
+        string mobileNum = "0931 702 7534";
+        string email = "Vinvin021205@gmail.com";
+        
+        
+        Console.WriteLine("Student Information:");
+        Console.WriteLine("\n");
+        Console.WriteLine("Student ID: " + StdId);
+        Console.WriteLine("Fullname: " + fullname);
+        Console.WriteLine("Nickname: " + nickname);
+        Console.WriteLine("Gender: " + gender);
+        Console.WriteLine("Year Level: " + yearlvl);
+        Console.WriteLine("Home Location: " + homeLoc);
+        Console.WriteLine("Program: " + program);
+        Console.WriteLine("Mobile Number: " + mobileNum);
+        Console.WriteLine("Personal Email: " + email);
+                
+        Console.ReadLine();
+    }
+}
