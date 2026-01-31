@@ -1,0 +1,56 @@
+/*
+    John Benedict S Bere
+    Activity 1
+    BSCS 2A
+    APPSDEV
+    1/31/26
+**/
+using System;
+
+class Demographics
+{
+    private int id;
+    private String name;
+    private String nickname;
+    private String gender;
+    private int yearlevel;
+    private String location;
+    private String course;
+    private long mobile; // Changed from int to long
+    private String email;
+    
+    public Demographics(int id, String name, String nickname, String gender, int yearlevel, String location, String course, long mobile, String email)
+    {
+        this.id = id;
+        this.name = name;
+        this.nickname = nickname;
+        this.gender = gender;
+        this.yearlevel = yearlevel;
+        this.location = location;
+        this.course = course;
+        this.mobile = mobile;
+        this.email = email;
+    }
+
+    public void displayInfo()
+    {
+        Console.WriteLine("Demographics Program by JOHN BENEDICT BERE");
+        Console.WriteLine();
+        Console.WriteLine("Student ID: " + id);
+        Console.WriteLine("Full Name: " + name);
+        Console.WriteLine("Nickname: " + nickname);
+        Console.WriteLine("Gender: " + gender);
+        Console.WriteLine("Year Level: " + yearlevel);
+        Console.WriteLine("Home location: " + location);
+        Console.WriteLine("Course: " + course);
+        Console.WriteLine("Mobile No: " + mobile);
+        Console.WriteLine("Personal Email: " + email);
+    }
+    
+    public static void Main(string[] args)
+    {
+        Demographics st = new Demographics(24962185, "John Benedict S Bere", "Benedict", "Male", 2, "Asturias", "Computer Science", 9919975713L, "john.bere212@gmail.com");  // Notice the L after the number
+        
+        st.displayInfo();
+    }
+}
