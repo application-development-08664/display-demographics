@@ -45,6 +45,7 @@ public class HelloWorld
         personalEmail = Console.ReadLine();
         
         //Display of Information
+        Console.WriteLine ("Demographics Program by " + studentName);
         Console.WriteLine ("Student ID     : " + studentID);
         Console.WriteLine ("Full Name      : " + studentName );
         Console.WriteLine ("Nick Name      : " + nickname);
