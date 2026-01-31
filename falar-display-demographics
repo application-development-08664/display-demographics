@@ -1,0 +1,33 @@
+/*
+    Name:James Andrei M. Falar
+    Course: BSCS - 2A
+**/
+using System;
+
+public class Demographics
+{
+    public static void Main(string[] args)
+    {
+        long studentId = 2490191862;
+        
+        String mobileNo = "5555-5555-9862";
+        String fullName = "James Andrei M. Falar";
+        String nickName = "Drei";
+        String gender = "Male";
+        String yearLevel = "Second Year";
+        String homeLocation = "Skina Japan atbang California";
+        String course = "BSCS";
+        String personalEmail = "jamesandreifalar@gmail.com";
+        
+        Console.WriteLine("Deomgraphics Program by James Andrei M. Falar\n");
+        Console.WriteLine("Student ID    : " + studentId);
+        Console.WriteLine("Full Name     : " + fullName);
+        Console.WriteLine("Nick Name     : " + nickName);
+        Console.WriteLine("Gender        : " + gender);
+        Console.WriteLine("Year Level    : " + yearLevel);
+        Console.WriteLine("Home Location : " + homeLocation);
+        Console.WriteLine("Course        : " + course);
+        Console.WriteLine("Mobile No.    : " + mobileNo);
+        Console.WriteLine("Personal Email: " + personalEmail);
+    }
+}
