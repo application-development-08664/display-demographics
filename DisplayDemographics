@@ -1,0 +1,29 @@
+using System;
+
+public class DisplayDemographics
+
+{
+    public static void Main(string[] args)
+    {
+        string fullName = "John Emmanuel Calderon";
+        string idNumber = "22627053";
+        string nickName = "John";
+        string gender = "Male";
+        string yearLevel = "2nd Year";
+        string address = "Brgy. Quiot Pardo, View Hills, Cebu City";
+        string course = "Bachelor of Science in Information Technology";
+        string mobNumber = "09953135742";
+        string email = "johnemmanuel2006calderon@gmail.com";
+        Console.WriteLine ("Demographics Program by" + fullName + "\n");
+        Console.WriteLine ("Student Id      : " + idNumber);
+        Console.WriteLine ("Full Name       : " + fullName);
+        Console.WriteLine ("Nick Name       : " + nickName);
+        Console.WriteLine ("Gender          : " + gender);
+        Console.WriteLine ("Year Level      : " + yearLevel);
+        Console.WriteLine ("Home Location   : " + address);
+        Console.WriteLine ("Course          : " + course);
+        Console.WriteLine ("Mobile No.      : " + mobNumber);
+        Console.WriteLine ("Personal Email  : " + email);
+        
+    }
+}
