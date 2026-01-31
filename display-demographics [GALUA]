@@ -1,0 +1,30 @@
+using System;
+
+public class HelloWorld
+{
+    public static void Main(string[] args)
+    {
+        
+        int studentId = 202310001;
+        String fullName = "John Michael Reyes";
+        String nickName = "Mike";
+        String gender= "Male";
+        String yearLevel = "3rd year";
+        String homeLocation = "123 St. Greenfield, Metro City";
+        String course = "Bachelor of Science in Computer Science";
+        String mobileNo = "+639123456789";
+        String personalEmail = "mike.reyes@example.com";
+        
+        Console.WriteLine ($"Student ID      : {studentId}");
+        Console.WriteLine ($"Full Name       : {fullName}");
+        Console.WriteLine ($"Nick Name       : {nickName}");
+        Console.WriteLine ($"Gender          : {gender}");
+        Console.WriteLine ($"Year Level      : {yearLevel}");
+        Console.WriteLine ($"Home Location   : {homeLocation}");
+        Console.WriteLine ($"Course          : {course}");
+        Console.WriteLine ($"Mobile No.      : {mobileNo}");
+        Console.WriteLine ($"Personal Email  : {personalEmail}");
+        
+        
+    }
+}
