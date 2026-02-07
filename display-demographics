@@ -1,0 +1,30 @@
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        int studentId = 12345;
+        string fullName = "Stephen Lanawan Abueva";
+        string nickName = "phen";
+        string gender = "Male";
+        string yearLevel = "2ndyear";
+        string homeLocation = "104 Carlocck Street, Cebu City";
+        string course = "Bachelor of Science in Information Technology";
+        string mobileNo = "09694782345";
+        string personalEmail = "stephenabueva31@gmail.com";
+
+        Console.WriteLine("Student ID: " + studentId);
+        Console.WriteLine("Full Name: " + fullName);
+        Console.WriteLine("Nick Name: " + nickName);
+        Console.WriteLine("Gender: " + gender);
+        Console.WriteLine("Year Level: " + yearLevel);
+        Console.WriteLine("Home Location: " + homeLocation);
+        Console.WriteLine("Course: " + course);
+        Console.WriteLine("Mobile No.: " + mobileNo);
+        Console.WriteLine("Personal Email: " + personalEmail);
+
+        Console.ReadKey();
+    }
+}
+
