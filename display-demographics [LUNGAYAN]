@@ -1,0 +1,41 @@
+using System;
+
+class DisplayDemographics
+{
+    static void Main()
+    {
+        string studentID;
+        string fullName;
+        string nickName;
+        string gender;
+        string yearLevel;
+        string homeLocation;
+        string course;
+        string mobileNo;
+        string personalEmail;
+
+        studentID = "24953358";
+        fullName = "Kenjay Lungayan";
+        nickName = "Kenj";
+        gender = "Male";
+        yearLevel = "2nd Year";
+        homeLocation = "Tisa, Cebu City";
+        course = "BS Information Technology";
+        mobileNo = "09123456789";
+        personalEmail = "kenjaylungayan@email.com";
+
+        Console.WriteLine("STUDENT DEMOGRAPHIC INFORMATION");
+        Console.WriteLine("----------GWAPO------------");
+        Console.WriteLine("Student ID     : " + studentID);
+        Console.WriteLine("Full Name      : " + fullName);
+        Console.WriteLine("Nick Name      : " + nickName);
+        Console.WriteLine("Gender         : " + gender);
+        Console.WriteLine("Year Level     : " + yearLevel);
+        Console.WriteLine("Home Location  : " + homeLocation);
+        Console.WriteLine("Course         : " + course);
+        Console.WriteLine("Mobile No.     : " + mobileNo);
+        Console.WriteLine("Personal Email : " + personalEmail);
+
+        Console.ReadKey();
+    }
+}
