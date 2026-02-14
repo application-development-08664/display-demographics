@@ -1,0 +1,30 @@
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        // My information
+        string studentID = "24882862";
+        string fullName = "Aldren Omandam";
+        string nickName = "dren/ayaret";
+        string gender = "Male";
+        string yearLevel = "2nd Year";
+        string homeLocation = "32 Oplas Compound";
+        string course = "Bachelor of Science Computer Science";
+        string mobileNo = "+639933890818";
+        string personalEmail = "omandamaldren29@gmail.com";
+
+    
+        Console.WriteLine("Demographics Program by Aldren Omandam\n");
+        Console.WriteLine($"Student ID     : {studentID}");
+        Console.WriteLine($"Full Name      : {fullName}");
+        Console.WriteLine($"Nick Name      : {nickName}");
+        Console.WriteLine($"Gender         : {gender}");
+        Console.WriteLine($"Year Level     : {yearLevel}");
+        Console.WriteLine($"Home Location  : {homeLocation}");
+        Console.WriteLine($"Course         : {course}");
+        Console.WriteLine($"Mobile No.     : {mobileNo}");
+        Console.WriteLine($"Personal Email : {personalEmail}");
+    }
+}
